@@ -1,0 +1,280 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\Enzo\\Documents\\Projetos\\Carta-Papai-Noel\\CartinhaPapaiNoel\\CartinhaPapaiNoel.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\Enzo\\Documents\\Projetos\\Carta-Papai-Noel\\CartinhaPapaiNoel.Application\\CartinhaPapaiNoel.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Enzo\\Documents\\Projetos\\Carta-Papai-Noel\\CartinhaPapaiNoel.Application\\CartinhaPapaiNoel.Application.csproj",
+        "projectName": "CartinhaPapaiNoel.Application",
+        "projectPath": "C:\\Users\\Enzo\\Documents\\Projetos\\Carta-Papai-Noel\\CartinhaPapaiNoel.Application\\CartinhaPapaiNoel.Application.csproj",
+        "packagesPath": "C:\\Users\\Enzo\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Enzo\\Documents\\Projetos\\Carta-Papai-Noel\\CartinhaPapaiNoel.Application\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Enzo\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net6.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net6.0": {
+            "targetAlias": "net6.0",
+            "projectReferences": {
+              "C:\\Users\\Enzo\\Documents\\Projetos\\Carta-Papai-Noel\\CartinhaPapaiNoel.Data\\CartinhaPapaiNoel.Data.csproj": {
+                "projectPath": "C:\\Users\\Enzo\\Documents\\Projetos\\Carta-Papai-Noel\\CartinhaPapaiNoel.Data\\CartinhaPapaiNoel.Data.csproj"
+              },
+              "C:\\Users\\Enzo\\Documents\\Projetos\\Carta-Papai-Noel\\CartinhaPapaiNoel.Domain\\CartinhaPapaiNoel.Domain.csproj": {
+                "projectPath": "C:\\Users\\Enzo\\Documents\\Projetos\\Carta-Papai-Noel\\CartinhaPapaiNoel.Domain\\CartinhaPapaiNoel.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net6.0": {
+          "targetAlias": "net6.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\6.0.428\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\Enzo\\Documents\\Projetos\\Carta-Papai-Noel\\CartinhaPapaiNoel.Data\\CartinhaPapaiNoel.Data.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Enzo\\Documents\\Projetos\\Carta-Papai-Noel\\CartinhaPapaiNoel.Data\\CartinhaPapaiNoel.Data.csproj",
+        "projectName": "CartinhaPapaiNoel.Data",
+        "projectPath": "C:\\Users\\Enzo\\Documents\\Projetos\\Carta-Papai-Noel\\CartinhaPapaiNoel.Data\\CartinhaPapaiNoel.Data.csproj",
+        "packagesPath": "C:\\Users\\Enzo\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Enzo\\Documents\\Projetos\\Carta-Papai-Noel\\CartinhaPapaiNoel.Data\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Enzo\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net6.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net6.0": {
+            "targetAlias": "net6.0",
+            "projectReferences": {
+              "C:\\Users\\Enzo\\Documents\\Projetos\\Carta-Papai-Noel\\CartinhaPapaiNoel.Domain\\CartinhaPapaiNoel.Domain.csproj": {
+                "projectPath": "C:\\Users\\Enzo\\Documents\\Projetos\\Carta-Papai-Noel\\CartinhaPapaiNoel.Domain\\CartinhaPapaiNoel.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net6.0": {
+          "targetAlias": "net6.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[6.0.25, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[6.0.25, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[6.0.25, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\6.0.428\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\Enzo\\Documents\\Projetos\\Carta-Papai-Noel\\CartinhaPapaiNoel.Domain\\CartinhaPapaiNoel.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Enzo\\Documents\\Projetos\\Carta-Papai-Noel\\CartinhaPapaiNoel.Domain\\CartinhaPapaiNoel.Domain.csproj",
+        "projectName": "CartinhaPapaiNoel.Domain",
+        "projectPath": "C:\\Users\\Enzo\\Documents\\Projetos\\Carta-Papai-Noel\\CartinhaPapaiNoel.Domain\\CartinhaPapaiNoel.Domain.csproj",
+        "packagesPath": "C:\\Users\\Enzo\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Enzo\\Documents\\Projetos\\Carta-Papai-Noel\\CartinhaPapaiNoel.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Enzo\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net6.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net6.0": {
+            "targetAlias": "net6.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net6.0": {
+          "targetAlias": "net6.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\6.0.428\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\Enzo\\Documents\\Projetos\\Carta-Papai-Noel\\CartinhaPapaiNoel\\CartinhaPapaiNoel.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Enzo\\Documents\\Projetos\\Carta-Papai-Noel\\CartinhaPapaiNoel\\CartinhaPapaiNoel.csproj",
+        "projectName": "CartinhaPapaiNoel",
+        "projectPath": "C:\\Users\\Enzo\\Documents\\Projetos\\Carta-Papai-Noel\\CartinhaPapaiNoel\\CartinhaPapaiNoel.csproj",
+        "packagesPath": "C:\\Users\\Enzo\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Enzo\\Documents\\Projetos\\Carta-Papai-Noel\\CartinhaPapaiNoel\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Enzo\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net6.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net6.0": {
+            "targetAlias": "net6.0",
+            "projectReferences": {
+              "C:\\Users\\Enzo\\Documents\\Projetos\\Carta-Papai-Noel\\CartinhaPapaiNoel.Application\\CartinhaPapaiNoel.Application.csproj": {
+                "projectPath": "C:\\Users\\Enzo\\Documents\\Projetos\\Carta-Papai-Noel\\CartinhaPapaiNoel.Application\\CartinhaPapaiNoel.Application.csproj"
+              },
+              "C:\\Users\\Enzo\\Documents\\Projetos\\Carta-Papai-Noel\\CartinhaPapaiNoel.Data\\CartinhaPapaiNoel.Data.csproj": {
+                "projectPath": "C:\\Users\\Enzo\\Documents\\Projetos\\Carta-Papai-Noel\\CartinhaPapaiNoel.Data\\CartinhaPapaiNoel.Data.csproj"
+              },
+              "C:\\Users\\Enzo\\Documents\\Projetos\\Carta-Papai-Noel\\CartinhaPapaiNoel.Domain\\CartinhaPapaiNoel.Domain.csproj": {
+                "projectPath": "C:\\Users\\Enzo\\Documents\\Projetos\\Carta-Papai-Noel\\CartinhaPapaiNoel.Domain\\CartinhaPapaiNoel.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net6.0": {
+          "targetAlias": "net6.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[6.0.25, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[6.0.25, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[6.0.25, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.5.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\6.0.428\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

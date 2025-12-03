@@ -1,0 +1,17 @@
+C:\Users\Enzo\Documents\Projetos\Carta-Papai-Noel\CartinhaPapaiNoel.Data\bin\Debug\net6.0\CartinhaPapaiNoel.Data.deps.json
+C:\Users\Enzo\Documents\Projetos\Carta-Papai-Noel\CartinhaPapaiNoel.Data\bin\Debug\net6.0\CartinhaPapaiNoel.Data.runtimeconfig.json
+C:\Users\Enzo\Documents\Projetos\Carta-Papai-Noel\CartinhaPapaiNoel.Data\bin\Debug\net6.0\CartinhaPapaiNoel.Data.dll
+C:\Users\Enzo\Documents\Projetos\Carta-Papai-Noel\CartinhaPapaiNoel.Data\bin\Debug\net6.0\CartinhaPapaiNoel.Data.pdb
+C:\Users\Enzo\Documents\Projetos\Carta-Papai-Noel\CartinhaPapaiNoel.Data\bin\Debug\net6.0\CartinhaPapaiNoel.Domain.dll
+C:\Users\Enzo\Documents\Projetos\Carta-Papai-Noel\CartinhaPapaiNoel.Data\bin\Debug\net6.0\CartinhaPapaiNoel.Domain.pdb
+C:\Users\Enzo\Documents\Projetos\Carta-Papai-Noel\CartinhaPapaiNoel.Data\obj\Debug\net6.0\CartinhaPapaiNoel.Data.csproj.AssemblyReference.cache
+C:\Users\Enzo\Documents\Projetos\Carta-Papai-Noel\CartinhaPapaiNoel.Data\obj\Debug\net6.0\CartinhaPapaiNoel.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Enzo\Documents\Projetos\Carta-Papai-Noel\CartinhaPapaiNoel.Data\obj\Debug\net6.0\CartinhaPapaiNoel.Data.AssemblyInfoInputs.cache
+C:\Users\Enzo\Documents\Projetos\Carta-Papai-Noel\CartinhaPapaiNoel.Data\obj\Debug\net6.0\CartinhaPapaiNoel.Data.AssemblyInfo.cs
+C:\Users\Enzo\Documents\Projetos\Carta-Papai-Noel\CartinhaPapaiNoel.Data\obj\Debug\net6.0\CartinhaPapaiNoel.Data.csproj.CoreCompileInputs.cache
+C:\Users\Enzo\Documents\Projetos\Carta-Papai-Noel\CartinhaPapaiNoel.Data\obj\Debug\net6.0\CartinhaPapaiNoel.Data.csproj.CopyComplete
+C:\Users\Enzo\Documents\Projetos\Carta-Papai-Noel\CartinhaPapaiNoel.Data\obj\Debug\net6.0\CartinhaPapaiNoel.Data.dll
+C:\Users\Enzo\Documents\Projetos\Carta-Papai-Noel\CartinhaPapaiNoel.Data\obj\Debug\net6.0\refint\CartinhaPapaiNoel.Data.dll
+C:\Users\Enzo\Documents\Projetos\Carta-Papai-Noel\CartinhaPapaiNoel.Data\obj\Debug\net6.0\CartinhaPapaiNoel.Data.pdb
+C:\Users\Enzo\Documents\Projetos\Carta-Papai-Noel\CartinhaPapaiNoel.Data\obj\Debug\net6.0\CartinhaPapaiNoel.Data.genruntimeconfig.cache
+C:\Users\Enzo\Documents\Projetos\Carta-Papai-Noel\CartinhaPapaiNoel.Data\obj\Debug\net6.0\ref\CartinhaPapaiNoel.Data.dll

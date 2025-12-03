@@ -1,0 +1,12 @@
+C:\Users\Enzo\Documents\Projetos\Carta-Papai-Noel\CartinhaPapaiNoel.Domain\bin\Debug\net6.0\CartinhaPapaiNoel.Domain.deps.json
+C:\Users\Enzo\Documents\Projetos\Carta-Papai-Noel\CartinhaPapaiNoel.Domain\bin\Debug\net6.0\CartinhaPapaiNoel.Domain.dll
+C:\Users\Enzo\Documents\Projetos\Carta-Papai-Noel\CartinhaPapaiNoel.Domain\bin\Debug\net6.0\CartinhaPapaiNoel.Domain.pdb
+C:\Users\Enzo\Documents\Projetos\Carta-Papai-Noel\CartinhaPapaiNoel.Domain\obj\Debug\net6.0\CartinhaPapaiNoel.Domain.csproj.AssemblyReference.cache
+C:\Users\Enzo\Documents\Projetos\Carta-Papai-Noel\CartinhaPapaiNoel.Domain\obj\Debug\net6.0\CartinhaPapaiNoel.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Enzo\Documents\Projetos\Carta-Papai-Noel\CartinhaPapaiNoel.Domain\obj\Debug\net6.0\CartinhaPapaiNoel.Domain.AssemblyInfoInputs.cache
+C:\Users\Enzo\Documents\Projetos\Carta-Papai-Noel\CartinhaPapaiNoel.Domain\obj\Debug\net6.0\CartinhaPapaiNoel.Domain.AssemblyInfo.cs
+C:\Users\Enzo\Documents\Projetos\Carta-Papai-Noel\CartinhaPapaiNoel.Domain\obj\Debug\net6.0\CartinhaPapaiNoel.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Enzo\Documents\Projetos\Carta-Papai-Noel\CartinhaPapaiNoel.Domain\obj\Debug\net6.0\CartinhaPapaiNoel.Domain.dll
+C:\Users\Enzo\Documents\Projetos\Carta-Papai-Noel\CartinhaPapaiNoel.Domain\obj\Debug\net6.0\refint\CartinhaPapaiNoel.Domain.dll
+C:\Users\Enzo\Documents\Projetos\Carta-Papai-Noel\CartinhaPapaiNoel.Domain\obj\Debug\net6.0\CartinhaPapaiNoel.Domain.pdb
+C:\Users\Enzo\Documents\Projetos\Carta-Papai-Noel\CartinhaPapaiNoel.Domain\obj\Debug\net6.0\ref\CartinhaPapaiNoel.Domain.dll
